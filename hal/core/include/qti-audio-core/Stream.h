@@ -138,10 +138,10 @@ class StreamContext {
         mFormat = std::move(other.mFormat);
         mChannelLayout = std::move(other.mChannelLayout);
         mSampleRate = other.mSampleRate;
+        mMixPortConfig = std::move(other.mMixPortConfig);
         mDataMQ = std::move(other.mDataMQ);
         mAsyncCallback = std::move(other.mAsyncCallback);
         mOutEventCallback = std::move(other.mOutEventCallback);
-        mMixPortConfig = std::move(other.mMixPortConfig);
         mDebugParameters = std::move(other.mDebugParameters);
         mFrameCount = other.mFrameCount;
         mNominalLatency =  other.mNominalLatency;
